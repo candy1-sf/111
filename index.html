@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>扫雷</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1.5v13M1.5 8h13M3.4 3.4l9.2 9.2M12.6 3.4L3.4 12.6' stroke='%23000' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='8' r='4.3' fill='%23000'/%3E%3Ccircle cx='6.5' cy='6.4' r='1' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="desktop">
+  <div class="win-window" id="win">
+    <div class="title-bar">
+      <div class="title-cluster">
+        <span class="title-icon" id="title-icon"></span>
+        <span class="title-text">扫雷</span>
+      </div>
+      <div class="title-buttons">
+        <button class="tb" tabindex="-1" aria-hidden="true">_</button>
+        <button class="tb" tabindex="-1" aria-hidden="true">□</button>
+        <button class="tb" tabindex="-1" aria-hidden="true">✕</button>
+      </div>
+    </div>
+    <div class="menu-bar" id="menu-bar">
+      <div class="menu-title" data-menu="game">游戏(<u>G</u>)</div>
+      <div class="menu-title" data-menu="help">帮助(<u>H</u>)</div>
+      <div class="menu-drop" id="menu-drop"></div>
+    </div>
+    <div class="game-area">
+      <div class="status-panel">
+        <div class="led" id="led-timer" aria-label="计时"></div>
+        <button class="smiley" id="smiley" aria-label="新游戏"></button>
+        <div class="led" id="led-mines" aria-label="剩余雷数"></div>
+      </div>
+      <div class="field-frame">
+        <div class="field" id="field"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="dialog-layer" id="dialog-layer"></div>
+<div class="fx-layer" id="fx-layer"></div>
+<script src="game.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
